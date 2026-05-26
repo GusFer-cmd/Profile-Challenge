@@ -34,7 +34,6 @@ fun ProfileDescription(
     tag: String,
     description: String,
 ) {
-
     Column(
         modifier = Modifier
             .fillMaxWidth()
