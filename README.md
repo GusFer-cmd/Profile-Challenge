@@ -33,8 +33,6 @@ O projeto consiste em uma tela de perfil moderna construída utilizando **Kotlin
 - Estado e recomposição
 - Layouts com `Row`, `Column` e `Box`
 - Componentes reutilizáveis
-- Manipulação de UI State
-- Estilização com tema customizado
 - Links externos no Compose
 
 ---
