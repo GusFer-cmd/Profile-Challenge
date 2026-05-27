@@ -37,7 +37,7 @@ fun ProfileDescription(
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = 13.dp, vertical = 0.dp)
+            .padding(horizontal = 16.dp, vertical = 0.dp)
     ) {
         Row(
             modifier = Modifier

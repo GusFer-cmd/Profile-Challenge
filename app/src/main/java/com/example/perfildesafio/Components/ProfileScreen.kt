@@ -74,7 +74,7 @@ fun ProfileScreen(
 
             ProfileHeader(modifier = Modifier)
 
-            Spacer(Modifier.height(18.dp))
+            Spacer(Modifier.height(38.dp))
 
             ProfileDescription(
                 name = "Webber",

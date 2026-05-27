@@ -8,7 +8,9 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
@@ -26,49 +28,39 @@ import com.example.perfildesafio.ui.theme.White
 fun ProfileHeader(
     modifier: Modifier
 ) {
-    Column(
+    val avatarSize = 136.dp
+    val avatarHalf = 32.dp
+
+    Box(
         modifier = Modifier
-            .fillMaxWidth(),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
+            .height(300.dp)
+            .wrapContentHeight()
     ) {
-        Box(
+
+        Image(
+            painter = painterResource(R.drawable.background),
+            contentDescription = "Image de Fundo do Perfil",
+            contentScale = ContentScale.Crop,
             modifier = Modifier
                 .fillMaxWidth()
-                .height(250.dp)
-        ) {
+                .clip(shape = RoundedCornerShape(20.dp))
+        )
 
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(212.dp)
-            ) {
-
-                Image(
-                    painter = painterResource(R.drawable.background),
-                    contentDescription = "Image de Fundo do Perfil",
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .clip(shape = RoundedCornerShape(20.dp))
+        Image(
+            painter = painterResource(R.drawable.webberpic),
+            contentDescription = "Imagem de Perfil",
+            contentScale = ContentScale.Crop,
+            modifier = Modifier
+                .size(avatarSize)
+                .align(Alignment.BottomCenter)
+                .offset(y = avatarHalf)
+                .clip(CircleShape)
+                .border(
+                    width = 5.dp,
+                    color = White,
+                    shape = CircleShape
                 )
-            }
-
-            Image(
-                painter = painterResource(R.drawable.webberpic),
-                contentDescription = "Imagem de Perfil",
-                contentScale = ContentScale.Crop,
-                modifier = Modifier
-                    .size(130.dp)
-                    .align(Alignment.BottomCenter)
-                    .clip(CircleShape)
-                    .border(
-                        width = 5.dp,
-                        color = White,
-                        shape = CircleShape
-                    )
-            )
-        }
+        )
     }
 }
 
