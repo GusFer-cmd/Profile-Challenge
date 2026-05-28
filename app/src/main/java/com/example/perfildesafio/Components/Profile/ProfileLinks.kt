@@ -26,7 +26,6 @@ import com.example.perfildesafio.R
 import com.example.perfildesafio.ui.theme.DMsansFamily
 import com.example.perfildesafio.ui.theme.Purple40
 import com.example.perfildesafio.ui.theme.Purple80
-import com.example.perfildesafio.ui.theme.PurpleGrey80
 
 @Composable
 fun ProfileLinks(

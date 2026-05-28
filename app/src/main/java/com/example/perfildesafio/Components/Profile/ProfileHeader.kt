@@ -33,7 +33,7 @@ fun ProfileHeader(
 
     Box(
         modifier = Modifier
-            .height(300.dp)
+            .height(220.dp)
             .wrapContentHeight()
     ) {
 
